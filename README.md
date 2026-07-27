@@ -253,3 +253,9 @@ Ab v1.0.0 folgt Brams der semantischen Versionierung. Änderungen an der stabile
 ## Browser
 
 Unterstützt werden aktuelle Versionen von Chromium, Firefox und WebKit. v1.1.0 bewahrt die BEM-Klassen, `data-brams-*`-Hooks und die öffentliche JavaScript-API aus v0.3 bis v1.0. Neue Layout-, Spezifikations- und `data-brams-demo-*`-Hooks bleiben bewusst außerhalb dieser Kompatibilitätszusage.
+
+<!-- github-cicd-policy -->
+## Local validation policy
+
+This repository does not use GitHub Actions or any other GitHub-hosted CI/CD. Run tests, linters, builds, and all other checks locally before merging. A documented successful local test run is sufficient for review and merge.
+<!-- /github-cicd-policy -->
